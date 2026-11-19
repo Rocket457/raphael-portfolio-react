@@ -1,0 +1,81 @@
+/* ===== Edit your info here ===== */
+export const SITE = {
+  name: "Raphael Soares",
+  fullName: "Raphael Soares de Brito",
+  email: "raphaelsoaresb@icloud.com",
+  phone: "+55 (41) 99763-3131",
+  whatsapp: "https://wa.me/5541997633131",
+  timeZone: "America/Sao_Paulo",
+};
+
+export const NAV = [
+  { to: "/about", label: "About" },
+  { to: "/about#milestones", label: "Milestones" },
+  { to: "/contact", label: "Contact" },
+];
+
+/* Works grid — replace placeholders with { yt, title, client } when ready.
+   For each yt id, put <id>.jpg (thumbnail) and <id>_prev.mp4 (short muted loop) in public/assets. */
+export const WORKS = [
+  { yt: "PL7LKUsCgIQ", title: "Trading World Champion Reveals the Orderflow Strategy", full: "Trading World Champion Reveals the Orderflow Strategy That Won the Robbins Cup", client: "IQ Capital — Interview edit", credits: ["Interview edit"], about: "Robbins World Cup champion Chris Creamer breaks down the order-flow strategy behind his 100% month. I edited the interview — structure, pacing and story — while the intro was cut by another editor.", stat: "2.6M views" },
+  { yt: "wdvMzTfJ1IE", title: "I Broke Into Andrea Cimi’s House", full: "I Broke Into Andrea Cimi’s House and Forced Him to Make Me Money", client: "IQ Capital — Complete edit", credits: ["Edit", "Motion graphics", "Sound design", "Color grading", "Audio mix"], about: "Brandon breaks into pro trader Andrea Cimi’s house to watch a full live session — ES futures with order flow, then a 0DTE SPX trade that decides the day. Full post-production, from raw footage to final master." },
+  { yt: "mMxCqpnG5Q0", title: "I Analyzed 10,000 Traders. 1 Strategy Always Wins", full: "I Analyzed 10,000 Traders. 1 Strategy ALWAYS Wins!", client: "IQ Capital — Motion graphics", credits: ["Motion graphics"], about: "A data breakdown of 10,000 IQ Capital traders and the 5% who actually get paid. I contributed motion graphics inserts on a video co-edited by the team." },
+  { yt: "lLfENY34J4E", title: "IQ Capital — Trading Reel", client: "IQ Capital — Editing & motion", credits: ["Edit", "Motion graphics"], about: "Short-form trading reel for IQ Capital." },
+  { yt: "UspTGMew0-g", title: "SoftBank’s Billion-Dollar AI Bet", client: "Filming, editing & motion", credits: ["Filming", "Edit", "Motion graphics"], about: "Business explainer for VSH Partners on SoftBank’s $2B bet on Intel and its plan to become the backbone of AI and chips. Shot, edited and animated end to end." },
+  { yt: "vCqQjkjGzls", title: "End of Minimum Retirement Age?", client: "Filming, direction & editing", credits: ["Direction", "Filming", "Edit", "Motion graphics"], about: "Explainer for VSH Aposenta on Brazil’s proposal to lower the minimum age for special retirement — turning a dense legal change into a clear, watchable video.", stat: "8K views" },
+  { vm: "1167819596", h: "1bfcd645bf", title: "Apple — Feel the Music", client: "Behance — Concept ad", credits: ["Concept", "Design", "Animation"], about: "Self-initiated concept ad for Apple Music, published as a Behance case study." },
+  { vm: "1175591387", h: "b1fc1e3fd1", title: "Frank Ocean — Endless", full: "Frank Ocean — Endless (OOH Poster Series)", client: "Behance — OOH posters", credits: ["Design", "Animation"], about: "Out-of-home poster series for Frank Ocean’s Endless — key visuals designed as print and animated as motion posters. Behance case study." },
+  { vm: "1171764975", h: "91705521b2", title: "AI Prompt — Motion Study", client: "Behance — Motion study", credits: ["Design", "Animation"], about: "Motion study animating an AI prompt interface — typing, UI states and transitions. Behance case study." },
+  { file: "meme-collection", title: "衛柏Neon — MeMe Collection", full: "Animated album cover for 衛柏Neon — MeMe Collection", client: "Animated album cover", credits: ["Animation"], about: "Animated album cover for 衛柏Neon — MeMe Collection." },
+  { yt: "n_9ICSWFVtI", title: "Brockhampton — Johnny", client: "Personal — Typography", credits: ["Typography", "Motion graphics", "Edit"], about: "Kinetic typography visualizer for Brockhampton’s “Johnny”. Short on screen, long in the making — every word hand-animated in After Effects." },
+  { yt: "E6EEIv6wR5Q", title: "Nemmz — PTSD", client: "Personal — Filming & editing", credits: ["Motion graphics", "Edit"], about: "Personal visualizer for a song I had on repeat." },
+  { yt: "OusZKz0zilE", title: "Blush — Doggy (Alt. Cut)", client: "Personal — Typography", credits: ["Typography", "Motion graphics"], about: "Fan-made typography visualizer for my favorite part of “Doggy”." },
+  { yt: "m2e42HRdJMo", title: "Frank Ocean — Blonde", client: "Personal — Editing & motion", credits: ["Motion graphics", "Edit"], about: "Personal motion piece built around Frank Ocean’s Blonde." },
+  { yt: "b0jxMFCnMVI", title: "Nintendo DS 3D", client: "Personal — Motion", credits: ["Motion graphics"], about: "Personal 3D motion piece — a Nintendo DS." },
+];
+
+export const CLIENTS = ["IQ Capital", "Client name", "Client name", "Client name"];
+
+export const SERVICES = [
+  "Educational Video Editing",
+  "Long-form Interview Editing",
+  "YouTube Full Edits",
+  "Multicam & Audio Sync",
+  "Shorts & Reels",
+  "Motion Graphics",
+];
+
+export const TIMELINE = [
+  {
+    yt: "PL7LKUsCgIQ",
+    year: "2.6M views",
+    title: "Robbins Cup champion interview",
+    text: "Edited the interview for IQ Capital — one of the channel’s most-watched long-form videos.",
+  },
+  {
+    yt: "wdvMzTfJ1IE",
+    year: "Full edit",
+    title: "Andrea Cimi episode",
+    text: "Complete edit of a one-hour episode for IQ Capital, from raw footage to final cut.",
+  },
+  { year: "Milestone", title: "Placeholder title", text: "Short description of this milestone." },
+];
+
+export const MILESTONES = [
+  ["10M+ views on YouTube", "2026"],
+  ["2.6M views — Robbins Cup champion interview", "2026"],
+  ["Full edit — Andrea Cimi episode (IQ Capital)", "2026"],
+  ["Milestone placeholder", "0000"],
+  ["Milestone placeholder", "0000"],
+];
+
+export const FAQ = [
+  ["What kind of videos do you edit?", "Educational content: long-form interviews and podcasts, expert conversations, lessons, courses and chart or screen-share explainers — plus the shorts and reels cut from them."],
+  ["Do you handle the full edit?", "Yes. From raw footage to final export: assembly, multicam and audio sync, story cut, graphics, sound clean-up and color."],
+  ["Can you also cut shorts from my long videos?", "Yes. I find the strongest standalone moments and format them vertically with titles and captions."],
+  ["How long does an edit take?", "It depends on the length of the footage and the level of finishing. Send the project details and I will reply with a timeline."],
+  ["Do you work with clients outside Brazil?", "Yes. I work remotely, in English, with creators and companies anywhere."],
+  ["How do I request a quote?", "Fill in the form above or email me with your footage length, deadline and a reference video you like."],
+];
+
+export const PROJECT_TYPES = ["Long-form interview", "Educational video / course", "YouTube full edit", "Shorts & reels", "Other"];
