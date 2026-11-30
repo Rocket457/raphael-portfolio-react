@@ -11,15 +11,11 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <PageTitle num="001" tag="Selected Works">Raphael Soares</PageTitle>
-        {hero && <div className="hero-vid" onClick={() => open(hero.id, hero.title, hero.hash, hero.local)}>
-          <AutoVideo key={hero.id} src={`/assets/${hero.id}_prev.mp4`} poster={`/assets/${hero.id}.jpg`} />
-          <span className="ico cbox">
-            <svg width="13" height="13" viewBox="0 0 11 11" fill="none" stroke="#fff" strokeWidth="1.1">
-              <path d="M1 5.5h9M6 1.5l4 4-4 4" />
-            </svg>
+        <PageTitle num="001" tag="Selected Works" after={hero && (
+          <span className="hero-vid" title={hero.title} onClick={() => open(hero.id, hero.title, hero.hash, hero.local)}>
+            <AutoVideo key={hero.id} src={`/assets/${hero.id}_prev.mp4`} poster={`/assets/${hero.id}.jpg`} />
           </span>
-        </div>}
+        )}>Raphael Soares</PageTitle>
       </section>
 
       {CATEGORIES.map(c => {
