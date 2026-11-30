@@ -25,13 +25,13 @@
   --pageTop:68px;
   --gridTop:258px;
   --vidTop:24px;
-  --cols:5;
+  --cols:6;
   --tagR:47px;
   --tagB:16px;
   --h2:44px;
 }
 @media (max-width:1439px){
-  :root{--h:100px;--heroTop:66px;--pageTop:66px;--gridTop:243px;--vidTop:16px;--cols:4}
+  :root{--h:100px;--heroTop:66px;--pageTop:66px;--gridTop:243px;--vidTop:16px;--cols:3}
 }
 @media (max-width:1199px){
   :root{--h:50px;--heroTop:91px;--pageTop:91px;--cols:3;--tagR:24px;--tagB:6px;--h2:36px}
