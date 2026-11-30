@@ -118,6 +118,11 @@ button,input,textarea,select{font:inherit;color:inherit}
 
 /* ---------- inner pages ---------- */
 .page-hero{padding:var(--pageTop) var(--pad) 0}
+.cat-head{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:8px 24px;margin:0 var(--pad) 16px;padding-top:14px;border-top:1px solid var(--fg-20,#2a2a2a)}
+.cat-blurb{color:var(--fg-60);font-size:12px;line-height:15.6px;padding-bottom:.35em}
+.cat-n{color:var(--fg-60);padding-bottom:.35em}
+.work-cat + .work-cat{margin-top:24px}
+@media (max-width:809px){.cat-head{grid-template-columns:1fr auto}.cat-blurb{grid-column:1/-1;grid-row:2;padding:0}}
 .section{padding:0 var(--pad)}
 .label{display:flex;align-items:center;gap:5px;padding-left:4px}
 .label::before{content:"";width:4px;height:4px;background:var(--fg)}
@@ -225,8 +230,8 @@ button,input,textarea,select{font:inherit;color:inherit}
   .hdr-nav,.hdr-right .clock,.hdr-mail{display:none}
   .burger{display:block}
   .hero{height:auto;padding-bottom:58px}
-  .hero .display{white-space:normal}
-  .hero .display .nm{width:100%}
+  .hero .display{flex-wrap:nowrap;font-size:min(var(--h),8.4vw)}
+  .hero .display .tag{min-width:0;margin:0 0 .1em auto;padding-left:8px}
   .display .tag{order:3;margin:0 0 4px 22px;padding-left:8px;border-left:1px solid var(--fg)}
   .hero-vid{position:relative;top:auto;right:auto;width:100%;height:auto;aspect-ratio:1;margin-top:24px}
   .works{row-gap:16px}

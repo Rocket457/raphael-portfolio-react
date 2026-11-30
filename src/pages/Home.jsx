@@ -2,7 +2,7 @@ import PageTitle from "../components/PageTitle.jsx";
 import AutoVideo from "../components/AutoVideo.jsx";
 import WorkCard from "../components/WorkCard.jsx";
 import { useVideoModal, useCurrentVideo } from "../components/VideoModal.jsx";
-import { WORKS } from "../data.js";
+import { WORKS, CATEGORIES } from "../data.js";
 
 export default function Home() {
   const open = useVideoModal();
@@ -22,9 +22,21 @@ export default function Home() {
         </div>}
       </section>
 
-      <div className="works">
-        {WORKS.map((w, i) => <WorkCard key={i} work={w} index={i} />)}
-      </div>
+      {CATEGORIES.map(c => {
+        const list = WORKS.filter(w => w.cat === c.key);
+        return (
+          <section key={c.key} id={c.key} className="work-cat">
+            <header className="cat-head rv">
+              <h2 className="h2">{c.label}</h2>
+              <p className="cat-blurb">{c.blurb}</p>
+              <span className="cat-n mono">{String(list.length).padStart(2, "0")}</span>
+            </header>
+            <div className="works">
+              {list.map((w, i) => <WorkCard key={w.yt || w.vm || w.file} work={w} index={i} />)}
+            </div>
+          </section>
+        );
+      })}
     </>
   );
 }
