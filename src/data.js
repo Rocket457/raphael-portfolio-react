@@ -71,10 +71,10 @@ export const TIMELINE = [
 ];
 
 export const MILESTONES = [
+  ["IQ Capital channel: 800 → 92K subscribers since I joined", "2026"],
   ["10M+ views on YouTube", "2026"],
   ["2.6M views — Robbins Cup champion interview", "2026"],
   ["Full edit — Andrea Cimi episode (IQ Capital)", "2026"],
-  ["Milestone placeholder", "0000"],
   ["Milestone placeholder", "0000"],
 ];
 

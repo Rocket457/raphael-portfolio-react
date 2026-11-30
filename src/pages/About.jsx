@@ -30,15 +30,17 @@ export default function About() {
         </div>
 
         <div className="philo rv">
-          <h3>Making complex ideas easy to watch</h3>
+          <h3>Editing, motion and music — one craft</h3>
           <p className="mono">
-            I am a video editor focused on educational content — long-form interviews, expert conversations, lessons and
-            chart explainers. My job is to turn hours of raw footage into a story people actually finish.
+            I am a video editor and motion designer. Day to day I edit long-form educational content — interviews,
+            expert conversations and chart explainers — turning hours of raw footage into a story people actually
+            finish. Since I joined IQ Capital, the channel grew from 800 to 92K subscribers.
           </p>
           <p className="mono">
-            I work story first: structure the conversation, remove what drags, and support every key idea with clear
-            graphics, clean sound and the right pace. The result is content that teaches, holds attention and keeps
-            growing on YouTube.
+            I also animate from scratch: livestream countdowns and backgrounds, concept ads and motion studies. And
+            music is where it all started — animated album covers and typography visualizers, every word timed to the
+            beat. Whatever the format, I work story first and care about pace, sound and the small details that keep
+            people watching.
           </p>
         </div>
       </section>
