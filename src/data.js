@@ -14,12 +14,12 @@ export const NAV = [
   { to: "/contact", label: "Contact" },
 ];
 
-/* Works grid — replace placeholders with { yt, title, client } when ready.
+/* Works grid — each entry needs { yt | vm | file, cat, title, client }.
    For each yt id, put <id>.jpg (thumbnail) and <id>_prev.mp4 (short muted loop) in public/assets. */
 export const CATEGORIES = [
-  { key: "edit", label: "Video Editing", blurb: "Long-form interviews, YouTube full edits and explainers." },
-  { key: "motion", label: "Animation & Motion", blurb: "Livestream graphics, concept ads and motion studies." },
   { key: "music", label: "Music", blurb: "Animated album covers and typography visualizers." },
+  { key: "motion", label: "Animation & Motion", blurb: "Livestream graphics, concept ads and motion studies." },
+  { key: "edit", label: "Video Editing", blurb: "Long-form interviews, YouTube full edits and explainers." },
 ];
 
 export const WORKS = [
@@ -34,8 +34,8 @@ export const WORKS = [
   { vm: "1167819596", cat: "motion", h: "1bfcd645bf", title: "Apple — Feel the Music", client: "Behance — Concept ad", credits: ["Concept", "Design", "Animation"], about: "Self-initiated concept ad for Apple Music, published as a Behance case study." },
   { vm: "1175591387", cat: "motion", h: "b1fc1e3fd1", title: "Frank Ocean — Endless", full: "Frank Ocean — Endless (OOH Poster Series)", client: "Behance — OOH posters", credits: ["Design", "Animation"], about: "Out-of-home poster series for Frank Ocean’s Endless — key visuals designed as print and animated as motion posters. Behance case study." },
   { vm: "1171764975", cat: "motion", h: "91705521b2", title: "AI Prompt — Motion Study", client: "Behance — Motion study", credits: ["Design", "Animation"], about: "Motion study animating an AI prompt interface — typing, UI states and transitions. Behance case study." },
-  { file: "sleepleaps-summer", cat: "music", title: "碎夢飛躍SleepLeaps — 外面是夏天", full: "Animated album cover for 碎夢飛躍SleepLeaps — 外面是夏天", client: "Animated album cover", credits: ["Animation"], about: "Animated cover art for 碎夢飛躍SleepLeaps’ album 外面是夏天 (“It’s Summer Outside”)." },
-  { file: "meme-collection", cat: "music", title: "衛柏Neon — MeMe Collection", full: "Animated album cover for 衛柏Neon — MeMe Collection", client: "Animated album cover", credits: ["Animation"], about: "Animated album cover for 衛柏Neon — MeMe Collection." },
+  { file: "sleepleaps-summer", cat: "music", title: "碎夢飛躍SleepLeaps — 外面是夏天", full: "Animated album cover for 碎夢飛躍SleepLeaps — 外面是夏天", client: "Animated album cover — Unofficial", credits: ["Animation"], about: "Animated cover art for 碎夢飛躍SleepLeaps’ album 外面是夏天 (“It’s Summer Outside”). A non-commercial, unofficial fan work." },
+  { file: "meme-collection", cat: "music", title: "衛柏Neon — MeMe Collection", full: "Animated album cover for 衛柏Neon — MeMe Collection", client: "Animated album cover — Unofficial", credits: ["Animation"], about: "Animated album cover for 衛柏Neon — MeMe Collection. A non-commercial, unofficial fan work." },
   { yt: "n_9ICSWFVtI", cat: "music", title: "Brockhampton — Johnny", client: "Personal — Typography", credits: ["Typography", "Motion graphics", "Edit"], about: "Kinetic typography visualizer for Brockhampton’s “Johnny”. Short on screen, long in the making — every word hand-animated in After Effects." },
   { yt: "E6EEIv6wR5Q", cat: "music", title: "Nemmz — PTSD", client: "Personal — Filming & editing", credits: ["Motion graphics", "Edit"], about: "Personal visualizer for a song I had on repeat." },
   { yt: "OusZKz0zilE", cat: "music", title: "Blush — Doggy (Alt. Cut)", client: "Personal — Typography", credits: ["Typography", "Motion graphics"], about: "Fan-made typography visualizer for my favorite part of “Doggy”." },
@@ -43,7 +43,7 @@ export const WORKS = [
   { yt: "b0jxMFCnMVI", cat: "motion", title: "Nintendo DS 3D", client: "Personal — Motion", credits: ["Motion graphics"], about: "Personal 3D motion piece — a Nintendo DS." },
 ];
 
-export const CLIENTS = ["IQ Capital", "Client name", "Client name", "Client name"];
+export const CLIENTS = ["IQ Capital", "VSH Partners", "VSH Aposenta"];
 
 export const SERVICES = [
   "Educational Video Editing",
@@ -67,7 +67,12 @@ export const TIMELINE = [
     title: "Andrea Cimi episode",
     text: "Complete edit of a one-hour episode for IQ Capital, from raw footage to final cut.",
   },
-  { year: "Milestone", title: "Placeholder title", text: "Short description of this milestone." },
+  {
+    yt: "h52a9zFp1d8",
+    year: "Full edit",
+    title: "$10 to $10,627 strategy breakdown",
+    text: "Complete edit of a gold scalping strategy breakdown for IQ Capital, from interview to graphics.",
+  },
 ];
 
 export const MILESTONES = [
@@ -75,7 +80,6 @@ export const MILESTONES = [
   ["10M+ views on YouTube", "2026"],
   ["2.6M views — Robbins Cup champion interview", "2026"],
   ["Full edit — Andrea Cimi episode (IQ Capital)", "2026"],
-  ["Milestone placeholder", "0000"],
 ];
 
 export const FAQ = [
