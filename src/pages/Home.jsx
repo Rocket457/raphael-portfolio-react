@@ -21,14 +21,6 @@ export default function Home({ page = "/" }) {
         )}>Raphael Soares</PageTitle>
       </section>
 
-      {!isMusic && (
-        <section className="highlights rv">
-          {HIGHLIGHTS.map(h => (
-            <div key={h.l}><span className="hl-n">{h.n}</span><span className="hl-l mono">{h.l}</span></div>
-          ))}
-        </section>
-      )}
-
       {CATEGORIES.filter(c => cats.includes(c.key)).map(c => {
         const list = WORKS.filter(w => w.cat === c.key);
         return (
@@ -37,6 +29,11 @@ export default function Home({ page = "/" }) {
               <h2 className="h2">{c.label}</h2>
               <p className="cat-blurb">{c.blurb}</p>
               <span className="cat-n mono">{String(list.length).padStart(2, "0")}</span>
+              {c.key === "edit" && (
+                <ul className="hl mono">
+                  {HIGHLIGHTS.map(h => <li key={h.n}><span>{h.n}</span> {h.l}</li>)}
+                </ul>
+              )}
             </header>
             <div className="works">
               {list.map((w, i) => <WorkCard key={w.yt || w.vm || w.file} work={w} index={i} />)}

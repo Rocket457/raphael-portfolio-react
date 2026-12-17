@@ -9,6 +9,7 @@ export const SITE = {
 };
 
 export const NAV = [
+  { to: "/music", label: "Music" },
   { to: "/about", label: "About" },
   { to: "/about#milestones", label: "Milestones" },
   { to: "/contact", label: "Contact" },
@@ -28,11 +29,11 @@ export const PAGES = {
   "/music": { cats: ["music"], tag: "Music Work" },
 };
 
-/* Highlights strip under the home title */
+/* Highlights line inside the Video Editing header */
 export const HIGHLIGHTS = [
-  { n: "2.6M", l: "views — Robbins Cup champion interview" },
-  { n: "354K", l: "views — Scalper vs. Quant live duel" },
-  { n: "IQ Capital · Terabyte · VSH", l: "clients" },
+  { n: "2.6M views", l: "Robbins Cup champion interview" },
+  { n: "354K views", l: "Scalper vs. Quant live duel" },
+  { n: "Clients", l: "IQ Capital, Terabyte, VSH" },
 ];
 
 export const WORKS = [
