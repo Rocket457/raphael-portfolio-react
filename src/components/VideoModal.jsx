@@ -4,9 +4,9 @@ import { createContext, useCallback, useContext, useEffect, useState } from "rea
 const Ctx = createContext(() => {});
 export const useVideoModal = () => useContext(Ctx);
 /* YouTube by default; Vimeo when a privacy hash is given */
-const embedUrl = v => v.hash
+const embedUrl = (v, w) => v.hash
   ? `https://player.vimeo.com/video/${v.id}?h=${v.hash}&autoplay=1&dnt=1`
-  : `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0`;
+  : `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0${w?.start ? `&start=${w.start}&end=${w.end}` : ""}`;
 const CurCtx = createContext(null);
 export const useCurrentVideo = () => useContext(CurCtx); // last video opened, null until first click
 
@@ -38,7 +38,7 @@ export function VideoModalProvider({ children }) {
               {video.local
                 ? <video src={`/assets/${video.id}.mp4`} autoPlay controls playsInline />
                 : <iframe
-                    src={embedUrl(video)}
+                    src={embedUrl(video, work)}
                     title={video.title}
                     allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
                     allowFullScreen
