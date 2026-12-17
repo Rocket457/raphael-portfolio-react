@@ -9,7 +9,7 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
 
-const TITLES = { "/": "Raphael Soares — Video Editor", "/about": "About — Raphael Soares", "/contact": "Contact — Raphael Soares" };
+const TITLES = { "/": "Raphael Soares — Video Editor", "/about": "About — Raphael Soares", "/contact": "Contact — Raphael Soares", "/music": "Music Work — Raphael Soares" };
 
 export default function App() {
   const { pathname, hash } = useLocation();
@@ -34,6 +34,7 @@ export default function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/music" element={<Home page="/music" />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<Home />} />

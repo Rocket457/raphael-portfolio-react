@@ -17,9 +17,22 @@ export const NAV = [
 /* Works grid — each entry needs { yt | vm | file, cat, title, client }.
    For each yt id, put <id>.jpg (thumbnail) and <id>_prev.mp4 (short muted loop) in public/assets. */
 export const CATEGORIES = [
-  { key: "music", label: "Music", blurb: "Animated album covers and typography visualizers." },
+  { key: "edit", label: "Video Editing", blurb: "Long-form interviews, YouTube full edits, sponsored ads and explainers." },
   { key: "motion", label: "Animation & Motion", blurb: "Livestream graphics, concept ads and motion studies." },
-  { key: "edit", label: "Video Editing", blurb: "Long-form interviews, YouTube full edits and explainers." },
+  { key: "music", label: "Music", blurb: "Animated album covers, typography visualizers and live visuals." },
+];
+
+/* "/" shows edit + motion; music lives on its own link, /music */
+export const PAGES = {
+  "/": { cats: ["edit", "motion"], tag: "Selected Works" },
+  "/music": { cats: ["music"], tag: "Music Work" },
+};
+
+/* Highlights strip under the home title */
+export const HIGHLIGHTS = [
+  { n: "2.6M", l: "views — Robbins Cup champion interview" },
+  { n: "354K", l: "views — Scalper vs. Quant live duel" },
+  { n: "IQ Capital · Terabyte · VSH", l: "clients" },
 ];
 
 export const WORKS = [
