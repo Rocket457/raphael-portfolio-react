@@ -31,13 +31,12 @@ export const PAGES = {
 
 /* Highlights line inside the Video Editing header */
 export const HIGHLIGHTS = [
-  { n: "2.6M views", l: "Robbins Cup champion interview" },
-  { n: "354K views", l: "Scalper vs. Quant live duel" },
-  { n: "Clients", l: "IQ Capital, Terabyte, VSH" },
+  { n: "3.8M+ views", l: "on client videos" }, // sum of client YouTube videos, Dec 2026
+  { n: "Worked with", l: "IQ Capital, Terabyte, Maicon Küster, VSH Partners, VSH Aposenta" },
 ];
 
 export const WORKS = [
-  { yt: "PL7LKUsCgIQ", cat: "edit", title: "Trading World Champion Reveals the Orderflow Strategy", full: "Trading World Champion Reveals the Orderflow Strategy That Won the Robbins Cup", client: "IQ Capital — Interview edit", credits: ["Interview edit"], about: "Robbins World Cup champion Chris Creamer breaks down the order-flow strategy behind his 100% month. I edited the interview — structure, pacing and story — while the intro was cut by another editor.", stat: "2.6M views" },
+  { yt: "PL7LKUsCgIQ", cat: "edit", title: "Trading World Champion Reveals the Orderflow Strategy", full: "Trading World Champion Reveals the Orderflow Strategy That Won the Robbins Cup", client: "IQ Capital — Interview edit", credits: ["Interview edit"], about: "Robbins World Cup champion Chris Creamer breaks down the order-flow strategy behind his 100% month. I edited the interview — structure, pacing and story — while the intro was cut by another editor.", stat: "2.9M views" },
   { yt: "EoYKOpeR1WI", cat: "edit", title: "Top-Ranked Scalper vs. Quant", full: "TOP-RANKED SCALPER vs. QUANT (Live 1v1 Trading Duel)", client: "IQ Capital — Full edit", credits: ["Full edit", "Motion graphics"], about: "Live 1v1 trading duel: top scalper Fabio Valentini trades order flow by hand against ex market maker Matteo Conti and his 8 algo bots — same session, two desks. Full edit of the 50-minute episode, from raw multicam to final cut.", stat: "354K views" },
   { yt: "wdvMzTfJ1IE", cat: "edit", title: "I Broke Into Andrea Cimi’s House", full: "I Broke Into Andrea Cimi’s House and Forced Him to Make Me Money", client: "IQ Capital — Complete edit", credits: ["Edit", "Motion graphics", "Sound design", "Color grading", "Audio mix"], about: "Brandon breaks into pro trader Andrea Cimi’s house to watch a full live session — ES futures with order flow, then a 0DTE SPX trade that decides the day. Full post-production, from raw footage to final master." },
   { yt: "h52a9zFp1d8", cat: "edit", title: "This Setup Turned $10 Into $10,627 in 21 Days", full: "This Exact Setup Turned $10 Into $10,627 in Only 21 Days (Full Strategy Exposed)", client: "IQ Capital — Complete edit", credits: ["Edit", "Motion graphics"], about: "Breakdown of one trader’s gold scalping strategy — gold futures only, right after the 6 PM ET reopen — that passed a $50K challenge bought for $10 in 21 days." },
@@ -75,7 +74,7 @@ export const SERVICES = [
 export const TIMELINE = [
   {
     yt: "PL7LKUsCgIQ",
-    year: "2.6M views",
+    year: "2.9M views",
     title: "Robbins Cup champion interview",
     text: "Edited the interview for IQ Capital — one of the channel’s most-watched long-form videos.",
   },
@@ -96,7 +95,7 @@ export const TIMELINE = [
 export const MILESTONES = [
   ["IQ Capital channel: 800 → 92K subscribers since I joined", "2026"],
   ["10M+ views on YouTube", "2026"],
-  ["2.6M views — Robbins Cup champion interview", "2026"],
+  ["2.9M views — Robbins Cup champion interview", "2026"],
   ["Full edit — Andrea Cimi episode (IQ Capital)", "2026"],
 ];
 
