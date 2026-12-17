@@ -3,7 +3,8 @@ import AutoVideo from "../components/AutoVideo.jsx";
 import WorkCard from "../components/WorkCard.jsx";
 import { useVideoModal, useCurrentVideo } from "../components/VideoModal.jsx";
 import { Link } from "react-router-dom";
-import { WORKS, CATEGORIES, PAGES, HIGHLIGHTS } from "../data.js";
+import RollNumber from "../components/RollNumber.jsx";
+import { WORKS, CATEGORIES, PAGES, TOTAL_VIEWS } from "../data.js";
 
 export default function Home({ page = "/" }) {
   const { cats, tag } = PAGES[page];
@@ -14,7 +15,9 @@ export default function Home({ page = "/" }) {
   return (
     <>
       <section className="hero">
-        <PageTitle num="001" tag={tag} after={hero && (
+        <PageTitle num="001" tag={tag} side={!isMusic && (
+          <span className="views"><RollNumber value={TOTAL_VIEWS} /><span className="views-l mono">views</span></span>
+        )} after={hero && (
           <span className="hero-vid" title={hero.title} onClick={() => open(hero.id, hero.title, hero.hash, hero.local)}>
             <AutoVideo key={hero.id} src={`/assets/${hero.id}_prev.mp4`} poster={`/assets/${hero.id}.jpg`} />
           </span>
@@ -29,11 +32,6 @@ export default function Home({ page = "/" }) {
               <h2 className="h2">{c.label}</h2>
               <p className="cat-blurb">{c.blurb}</p>
               <span className="cat-n mono">{String(list.length).padStart(2, "0")}</span>
-              {c.key === "edit" && (
-                <ul className="hl mono">
-                  {HIGHLIGHTS.map(h => <li key={h.n}><span>{h.n}</span> {h.l}</li>)}
-                </ul>
-              )}
             </header>
             <div className="works">
               {list.map((w, i) => <WorkCard key={w.yt || w.vm || w.file} work={w} index={i} />)}

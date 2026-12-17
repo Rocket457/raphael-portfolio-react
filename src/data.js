@@ -29,11 +29,8 @@ export const PAGES = {
   "/music": { cats: ["music"], tag: "Music Work" },
 };
 
-/* Highlights line inside the Video Editing header */
-export const HIGHLIGHTS = [
-  { n: "3.8M+ views", l: "on client videos" }, // sum of client YouTube videos, Dec 2026
-  { n: "Worked with", l: "IQ Capital, Terabyte, Maicon Küster, VSH Partners, VSH Aposenta" },
-];
+/* Total YouTube views of every video in the portfolio (3,854,030 on 2026-12-17); shown next to the name */
+export const TOTAL_VIEWS = "3.8M+";
 
 export const WORKS = [
   { yt: "PL7LKUsCgIQ", cat: "edit", title: "Trading World Champion Reveals the Orderflow Strategy", full: "Trading World Champion Reveals the Orderflow Strategy That Won the Robbins Cup", client: "IQ Capital — Interview edit", credits: ["Interview edit"], about: "Robbins World Cup champion Chris Creamer breaks down the order-flow strategy behind his 100% month. I edited the interview — structure, pacing and story — while the intro was cut by another editor.", stat: "2.9M views" },
